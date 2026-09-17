@@ -1,0 +1,40 @@
+# components/navbar
+
+
+Import: `import { Navbar } from "@tundralibs/ui/navbar"`
+
+Rendered in every variant on the catalogue (`deno task build:demos`, then `demo/index.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
+
+## Functions
+
+### `Navbar`
+
+```ts
+Navbar(props: NavbarProps): Html
+```
+
+## Types
+
+### `NavbarLink`
+
+| Prop | Type | Required | Description |
+| --- | --- | --- | --- |
+| `href` | `string` | yes |  |
+| `label` | `string` | yes |  |
+| `active` | `boolean` |  |  |
+
+### `NavbarProps`
+
+| Prop | Type | Required | Description |
+| --- | --- | --- | --- |
+| `id` | `string` |  |  |
+| `brand` | `string | Html` |  |  |
+| `links` | `NavbarLink[]` |  |  |
+| `actions` | `string | Html` |  | Extra content pinned to the end, e.g. a user menu or theme switch. |
+| `attrs` | `Attrs` |  |  |
+
+## CSS hooks
+
+Classes defined by `components/navbar/navbar.css` — structural, token-driven; override from an unlayered stylesheet (see [Theming](UI-Theming)):
+
+`.js`, `.navbar`, `.navbar__actions`, `.navbar__brand`, `.navbar__link`, `.navbar__link--active`, `.navbar__nav`, `.navbar__spacer`, `.navbar__toggle`, `.navbar__toggle--sidebar`

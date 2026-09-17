@@ -1,0 +1,33 @@
+# components/form
+
+
+Import: `import { Form } from "@tundralibs/ui/form"`
+
+Rendered in every variant on the catalogue (`deno task build:demos`, then `demo/index.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
+
+## Functions
+
+### `Form`
+
+```ts
+Form(props: FormProps): Html
+```
+
+## Types
+
+### `FormProps`
+
+| Prop | Type | Required | Description |
+| --- | --- | --- | --- |
+| `id` | `string` |  |  |
+| `action` | `string` |  |  |
+| `method` | `"get" | "post"` |  |  |
+| `error` | `{ message: string; fields: Readonly }` |  | rAPId's `RapidFormError` (§6) — rendered as a banner above `content`. |
+| `content` | `Html` | yes |  |
+| `attrs` | `Attrs` |  |  |
+
+## CSS hooks
+
+Classes defined by `components/form/form.css` — structural, token-driven; override from an unlayered stylesheet (see [Theming](UI-Theming)):
+
+`.form`

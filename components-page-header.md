@@ -1,0 +1,34 @@
+# components/page-header
+
+
+Import: `import { PageHeader } from "@tundralibs/ui/page-header"`
+
+Rendered in every variant on the catalogue (`deno task build:demos`, then `demo/index.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
+
+## Functions
+
+### `PageHeader`
+
+```ts
+PageHeader(props: PageHeaderProps): Html
+```
+
+The title row at the top of a page: breadcrumb, h1, actions.
+
+## Types
+
+### `PageHeaderProps`
+
+| Prop | Type | Required | Description |
+| --- | --- | --- | --- |
+| `title` | `string | Html` | yes |  |
+| `subtitle` | `string | Html` |  |  |
+| `breadcrumb` | `Html` |  | Usually a `Breadcrumb`. |
+| `actions` | `Html` |  | Buttons, a Segmented, a search… |
+| `attrs` | `Attrs` |  |  |
+
+## CSS hooks
+
+Classes defined by `components/page-header/page-header.css` — structural, token-driven; override from an unlayered stylesheet (see [Theming](UI-Theming)):
+
+`.page-header`, `.page-header__actions`, `.page-header__heading`, `.page-header__subtitle`, `.page-header__title`

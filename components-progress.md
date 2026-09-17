@@ -1,0 +1,26 @@
+# components/progress
+
+
+Import: `import { Progress, Spinner } from "@tundralibs/ui/progress"`
+
+Rendered in every variant on the catalogue (`deno task build:demos`, then `demo/index.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
+
+## Functions
+
+### `Progress`
+
+```ts
+Progress(props: { value: number; max?: number; attrs?: Attrs }): Html
+```
+
+### `Spinner`
+
+```ts
+Spinner(props = …: { label?: string; attrs?: Attrs }): Html
+```
+
+## CSS hooks
+
+Classes defined by `components/progress/progress.css` — structural, token-driven; override from an unlayered stylesheet (see [Theming](UI-Theming)):
+
+`.progress`, `.spinner`

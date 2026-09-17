@@ -1,0 +1,39 @@
+# components/dropdown
+
+
+Import: `import { Dropdown } from "@tundralibs/ui/dropdown"`
+
+Rendered in every variant on the catalogue (`deno task build:demos`, then `demo/index.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
+
+## Functions
+
+### `Dropdown`
+
+```ts
+Dropdown(props: DropdownProps): Html
+```
+
+## Types
+
+### `DropdownProps`
+
+| Prop | Type | Required | Description |
+| --- | --- | --- | --- |
+| `id` | `string` | yes |  |
+| `trigger` | `string | Html` | yes |  |
+| `content` | `Html` | yes |  |
+| `align` | `"start" | "end"` |  |  |
+| `triggerClass` | `string` |  | Extra classes on the trigger, e.g. `btn btn--outline btn--icon` to make it the caret half of a split button inside a `ButtonGroup`. |
+| `attrs` | `Attrs` |  |  |
+
+## CSS hooks
+
+Classes defined by `components/dropdown/dropdown.css` — structural, token-driven; override from an unlayered stylesheet (see [Theming](UI-Theming)):
+
+`.dropdown`, `.dropdown__panel`, `.dropdown__panel--end`, `.dropdown__panel--fixed`, `.dropdown__trigger`
+
+## Behaviour
+
+`components/dropdown/dropdown.js` ships in `ui.js` (delegated on `document`, re-initialised after a rAPId swap).
+
+Attributes it reads or writes: `data-action`, `data-dropdown-clip`, `data-table`, `data-toggle`.
