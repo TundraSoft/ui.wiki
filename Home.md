@@ -4,6 +4,7 @@ Mirrored from [docs/](https://github.com/TundraSoft/ui/blob/main/docs) on every 
 
 ## Guides
 
+- [Recipes](UI-Recipes)
 - [Getting started](UI-Getting-Started)
 - [Components](UI-Components)
 - [Layouts](UI-Layouts)

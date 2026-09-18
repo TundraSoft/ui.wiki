@@ -16,7 +16,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [collapsible](components-collapsible) — `Collapsible`, `Accordion`
 - [combobox](components-combobox) — `ComboboxList`, `Combobox`
 - [command](components-command) — `CommandList`, `Command`
-- [data-table](components-data-table) — `DataTable`
+- [data-table](components-data-table) — `RowActions`, `DataTable`
 - [datepicker](components-datepicker) — `formatDate`, `DatePickerPanel`, `DatePicker`
 - [dropdown](components-dropdown) — `Dropdown`
 - [dropzone](components-dropzone) — `Dropzone`
