@@ -11,6 +11,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [breadcrumb](components-breadcrumb) — `Breadcrumb`
 - [button](components-button) — `Button`, `ButtonGroup`
 - [card](components-card) — `CardMedia`, `CardHeader`, `CardBody`, `CardFooter`, `Card`
+- [card-fields](components-card-fields) — `CardFields`
 - [chart](components-chart) — `ChartScript`, `chartOptions`, `Chart`
 - [choice](components-choice) — `Choice`, `Checkbox`, `Radio`, `ChoiceGroup`
 - [collapsible](components-collapsible) — `Collapsible`, `Accordion`
@@ -25,7 +26,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [form](components-form) — `Form`
 - [form-field](components-form-field) — `FormField`, `FormGrid`, `FormActions`
 - [grid](components-grid) — `Grid`, `GridCol`
-- [input](components-input) — `attr`, `messageAttrs`, `Input`, `FloatingInput`, `InputIcon`, `InputGroup`
+- [input](components-input) — `attr`, `messageAttrs`, `Counter`, `Input`, `FloatingInput`, `InputIcon`, `InputGroup`
 - [menu](components-menu) — `Menu`
 - [modal](components-modal) — `Modal`
 - [navbar](components-navbar) — `Navbar`
@@ -71,5 +72,6 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [assets](package-assets) — `uiAssetUrl`, `uiAssetsDir`, `copyUiAssets`
 - [shared-attrs](package-shared-attrs) — `renderAttrs`, `classAttrs`
 - [shared-classnames](package-shared-classnames) — `cx`
+- [shared-compose](package-shared-compose) — `emailFrom`, `telFrom`, `urlFrom`
 - [shared-icons](package-shared-icons) — `IconSprite`, `spriteSvg`, `Icon`
 - [version](package-version)
