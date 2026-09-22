@@ -32,7 +32,6 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [otp](components-otp) — `Otp`
 - [page-header](components-page-header) — `PageHeader`
 - [pagination](components-pagination) — `Pagination`
-- [password](components-password) — `PasswordInput`
 - [popover](components-popover) — `Popover`, `PopoverTrigger`
 - [progress](components-progress) — `Progress`, `Spinner`
 - [segmented](components-segmented) — `Segmented`

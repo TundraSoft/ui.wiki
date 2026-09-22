@@ -45,7 +45,6 @@ Every export, generated from the sources — see [Reference](Reference).
 - [otp](components-otp)
 - [page-header](components-page-header)
 - [pagination](components-pagination)
-- [password](components-password)
 - [popover](components-popover)
 - [progress](components-progress)
 - [segmented](components-segmented)
