@@ -19,6 +19,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [command](components-command) — `CommandList`, `Command`
 - [data-table](components-data-table) — `RowActions`, `DataTable`
 - [datepicker](components-datepicker) — `formatDate`, `DatePickerPanel`, `DatePicker`
+- [datetimepicker](components-datetimepicker) — `toUtcIso`, `utcParts`, `dateTimePresets`, `DateTimePicker`
 - [dropdown](components-dropdown) — `Dropdown`
 - [dropzone](components-dropzone) — `Dropzone`
 - [editor](components-editor) — `Editor`
@@ -45,6 +46,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [tabs](components-tabs) — `Tabs`
 - [textarea](components-textarea) — `Textarea`
 - [timeline](components-timeline) — `Timeline`
+- [timepicker](components-timepicker) — `timeToMinutes`, `minutesToTime`, `timeSlots`, `TimePicker`
 - [toast](components-toast) — `Toast`, `ToastRegion`
 - [toolbar](components-toolbar) — `Toolbar`
 - [tooltip](components-tooltip) — `Tooltip`
@@ -72,6 +74,6 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [assets](package-assets) — `uiAssetUrl`, `uiAssetsDir`, `copyUiAssets`
 - [shared-attrs](package-shared-attrs) — `renderAttrs`, `classAttrs`
 - [shared-classnames](package-shared-classnames) — `cx`
-- [shared-compose](package-shared-compose) — `emailFrom`, `telFrom`, `urlFrom`
+- [shared-compose](package-shared-compose) — `emailFrom`, `telFrom`, `urlFrom`, `dateTimeFrom`
 - [shared-icons](package-shared-icons) — `IconSprite`, `spriteSvg`, `Icon`
 - [version](package-version)
