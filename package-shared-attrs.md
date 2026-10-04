@@ -1,9 +1,20 @@
 # package/shared-attrs
 
 
-Import: `import { renderAttrs, classAttrs } from "@tundralibs/ui/shared/attrs"`
+Import: `import { mergeAttrs, renderAttrs, classAttrs } from "@tundralibs/ui/shared/attrs"`
 
 ## Functions
+
+### `mergeAttrs`
+
+```ts
+mergeAttrs(base: Attrs | undefined, own: Attrs): Attrs
+```
+
+A caller's `attrs` with the component's own attributes on top — except
+that an own value of `undefined` ("not set by this prop") never erases
+what the caller passed. A plain `{ ...attrs, own: maybe }` spread drops
+the caller's `own` whenever the prop is absent; use this instead.
 
 ### `renderAttrs`
 

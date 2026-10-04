@@ -72,7 +72,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 ## package
 
 - [assets](package-assets) — `uiAssetUrl`, `uiAssetsDir`, `copyUiAssets`
-- [shared-attrs](package-shared-attrs) — `renderAttrs`, `classAttrs`
+- [shared-attrs](package-shared-attrs) — `mergeAttrs`, `renderAttrs`, `classAttrs`
 - [shared-classnames](package-shared-classnames) — `cx`
 - [shared-compose](package-shared-compose) — `emailFrom`, `telFrom`, `urlFrom`, `dateTimeFrom`
 - [shared-icons](package-shared-icons) — `IconSprite`, `spriteSvg`, `Icon`
