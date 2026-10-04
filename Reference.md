@@ -9,7 +9,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [avatar](components-avatar) — `Avatar`, `AvatarGroup`
 - [badge](components-badge) — `Badge`, `Chip`
 - [breadcrumb](components-breadcrumb) — `Breadcrumb`
-- [button](components-button) — `Button`, `ButtonGroup`
+- [button](components-button) — `Button`, `ButtonGroup`, `CopyButton`
 - [card](components-card) — `CardMedia`, `CardHeader`, `CardBody`, `CardFooter`, `Card`
 - [card-fields](components-card-fields) — `CardFields`
 - [chart](components-chart) — `ChartScript`, `chartOptions`, `Chart`
@@ -24,12 +24,12 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [dropzone](components-dropzone) — `Dropzone`
 - [editor](components-editor) — `Editor`
 - [empty](components-empty) — `Empty`
-- [form](components-form) — `Form`
+- [form](components-form) — `CsrfField`, `Form`
 - [form-field](components-form-field) — `FormField`, `FormGrid`, `FormActions`
 - [grid](components-grid) — `Grid`, `GridCol`
 - [input](components-input) — `attr`, `messageAttrs`, `Counter`, `Input`, `FloatingInput`, `InputIcon`, `InputGroup`
 - [menu](components-menu) — `Menu`
-- [modal](components-modal) — `Modal`
+- [modal](components-modal) — `Modal`, `ConfirmModal`
 - [navbar](components-navbar) — `Navbar`
 - [otp](components-otp) — `Otp`
 - [page-header](components-page-header) — `PageHeader`
@@ -43,7 +43,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [slider](components-slider) — `Slider`
 - [stat](components-stat) — `Stat`
 - [switch](components-switch) — `Switch`
-- [tabs](components-tabs) — `Tabs`
+- [tabs](components-tabs) — `Tabs`, `TabLinks`
 - [textarea](components-textarea) — `Textarea`
 - [timeline](components-timeline) — `Timeline`
 - [timepicker](components-timepicker) — `timeToMinutes`, `minutesToTime`, `timeSlots`, `TimePicker`
