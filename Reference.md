@@ -67,7 +67,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 
 - [core](templates-core) — `createCoreTemplate`
 - [errors](templates-errors)
-- [layout](templates-layout) — `asRapidLayout`, `createLayoutTemplate`
+- [layout](templates-layout) — `asRapidLayout`, `PageCrumbs`, `createLayoutTemplate`
 
 ## package
 
