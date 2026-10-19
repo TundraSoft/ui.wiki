@@ -17,6 +17,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [collapsible](components-collapsible) — `Collapsible`, `Accordion`
 - [combobox](components-combobox) — `ComboboxList`, `Combobox`
 - [command](components-command) — `CommandList`, `Command`
+- [consent](components-consent) — `ConsentBanner`
 - [data-table](components-data-table) — `RowActions`, `DataTable`
 - [datepicker](components-datepicker) — `formatDate`, `DatePickerPanel`, `DatePicker`
 - [datetimepicker](components-datetimepicker) — `toUtcIso`, `utcParts`, `dateTimePresets`, `DateTimePicker`

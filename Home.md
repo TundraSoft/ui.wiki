@@ -30,6 +30,7 @@ Every export, generated from the sources — see [Reference](Reference).
 - [collapsible](components-collapsible)
 - [combobox](components-combobox)
 - [command](components-command)
+- [consent](components-consent)
 - [data-table](components-data-table)
 - [datepicker](components-datepicker)
 - [datetimepicker](components-datetimepicker)
