@@ -3,7 +3,7 @@
 
 Import: `import { Dropdown } from "@tundralibs/ui/dropdown"`
 
-Rendered in every variant on the catalogue (`deno task build:demos`, then `demo/index.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
+Shown on its demo page (`deno task build:demos`, then `demo/components/dropdown.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
 
 ## Functions
 

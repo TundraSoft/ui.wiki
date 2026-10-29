@@ -3,7 +3,7 @@
 
 Import: `import { Dropzone } from "@tundralibs/ui/dropzone"`
 
-Rendered in every variant on the catalogue (`deno task build:demos`, then `demo/index.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
+Shown on its demo page (`deno task build:demos`, then `demo/components/dropzone.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
 
 ## Functions
 

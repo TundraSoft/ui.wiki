@@ -3,7 +3,7 @@
 
 Import: `import { SplitLayout } from "@tundralibs/ui/layouts/split"`
 
-Rendered in every variant on the catalogue (`deno task build:demos`, then `demo/index.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
+Shown on its demo page (`deno task build:demos`, then `demo/layouts/split.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
 
 ## Functions
 

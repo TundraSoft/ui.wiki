@@ -3,7 +3,7 @@
 
 Import: `import { SidebarLayout } from "@tundralibs/ui/layouts/sidebar"`
 
-Rendered in every variant on the catalogue (`deno task build:demos`, then `demo/index.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
+Shown on its demo page (`deno task build:demos`, then `demo/layouts/sidebar.html`). Guides: [Getting started](UI-Getting-Started) · [rAPId integration](UI-Rapid) · [Theming](UI-Theming).
 
 ## Functions
 
@@ -55,7 +55,9 @@ SidebarLayout({
     collapsible: true,
     items: [{ label: "Dashboard", href: "/", active: true }, { label: "Invoices", href: "/invoices" }],
   }),
-  content: html`${PageHeader({ title: "Dashboard" })}<p>…</p>`,
+  content: html`
+    ${PageHeader({ title: "Dashboard" })}<p>…</p>
+  `,
 })
 ```
 
