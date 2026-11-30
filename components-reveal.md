@@ -239,6 +239,16 @@ How tall each step's scroll band is: 60 / 80 / 100 vh.
 - `"md"`
 - `"lg"`
 
+### `ScrollStepsTransition`
+
+How the stage changes picture. `crossfade`: the outgoing and incoming
+pictures fade together. `fade-in`: the outgoing one is hidden at once and
+the incoming one fades in — for pictures of different sizes or shapes,
+which would otherwise show through each other mid-fade.
+
+- `"crossfade"`
+- `"fade-in"`
+
 ### `ScrollStep`
 
 | Prop | Type | Required | Description |
@@ -256,6 +266,7 @@ How tall each step's scroll band is: 60 / 80 / 100 vh.
 | `stage` | `"start" | "end"` |  | Which side the stage sits on at ≥ 768. @default "end" |
 | `label` | `string` |  | Accessible name of the step list. @default "Steps" |
 | `dim` | `boolean` |  | Mute the text of the steps that are not current. `false` keeps every step at full text colour — only the stage's picture changes. @default true |
+| `transition` | `ScrollStepsTransition` |  | How the stage changes picture. See {@link ScrollStepsTransition}. @default "crossfade" |
 | `attrs` | `Attrs` |  |  |
 
 ## Usage
@@ -418,13 +429,14 @@ html`
 
 ### A reading-progress bar and a scrollytelling section
 
-`ScrollProgress` without a target is CSS-only where scroll timelines exist; `ScrollSteps` stacks below 768.
+`ScrollProgress` without a target is CSS-only where scroll timelines exist; `ScrollSteps` stacks below 768. `transition: "fade-in"` swaps pictures of different sizes without blending them.
 
 ```ts
 html`
   ${ScrollProgress()}${ScrollSteps({
     id: "how-it-works",
     height: "md",
+    transition: "fade-in",
     steps: [
       {
         content: html`
@@ -451,7 +463,7 @@ html`
 <div class="scroll-progress" data-scroll-progress="" aria-hidden="true">
   <div class="scroll-progress__bar"></div>
 </div>
-<section class="scroll-steps scroll-steps--md" id="how-it-works" data-scroll-steps="">
+<section class="scroll-steps scroll-steps--md scroll-steps--fade-in" id="how-it-works" data-scroll-steps="">
   <ol class="scroll-steps__list" aria-label="Steps">
     <li class="scroll-steps__step is-active" id="how-it-works-step-1" data-scroll-step="0" aria-current="step">
       <div class="scroll-steps__text">
@@ -485,7 +497,7 @@ html`
 
 Classes defined by `components/reveal/reveal.css` — structural, token-driven; override from an unlayered stylesheet (see [Theming](UI-Theming)):
 
-`.count-up`, `.is-revealed`, `.js`, `.lazy-section`, `.parallax`, `.reveal`, `.reveal--delay-1`, `.reveal--delay-2`, `.reveal--delay-3`, `.reveal-group`, `.scroll-progress`, `.scroll-progress--bottom`, `.scroll-progress__bar`, `.scroll-steps`, `.scroll-steps--lg`, `.scroll-steps--no-dim`, `.scroll-steps--sm`, `.scroll-steps--stage-start`, `.scroll-steps__inline-media`, `.scroll-steps__list`, `.scroll-steps__media`, `.scroll-steps__stage`, `.scroll-steps__step`, `.scroll-steps__text`
+`.count-up`, `.is-active`, `.is-revealed`, `.js`, `.lazy-section`, `.parallax`, `.reveal`, `.reveal--delay-1`, `.reveal--delay-2`, `.reveal--delay-3`, `.reveal-group`, `.scroll-progress`, `.scroll-progress--bottom`, `.scroll-progress__bar`, `.scroll-steps`, `.scroll-steps--fade-in`, `.scroll-steps--lg`, `.scroll-steps--no-dim`, `.scroll-steps--sm`, `.scroll-steps--stage-start`, `.scroll-steps__inline-media`, `.scroll-steps__list`, `.scroll-steps__media`, `.scroll-steps__stage`, `.scroll-steps__step`, `.scroll-steps__text`
 
 ## Behaviour
 
