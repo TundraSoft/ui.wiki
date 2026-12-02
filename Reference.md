@@ -17,16 +17,19 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [card-fields](components-card-fields) — `CardFields`
 - [carousel](components-carousel) — `Carousel`
 - [chart](components-chart) — `ChartScript`, `chartOptions`, `Chart`
+- [chat](components-chat) — `ChatMessage`, `ChatDay`, `ChatNote`, `ChatList`, `ChatTyping`, `ChatComposer`, `Chat`
 - [choice](components-choice) — `Choice`, `Checkbox`, `Radio`, `ChoiceGroup`
+- [choice-card](components-choice-card) — `ChoiceCard`, `ChoiceCardGroup`
 - [code](components-code) — `codeHtml`, `CodeBlock`
 - [collapsible](components-collapsible) — `Collapsible`, `Accordion`
 - [color-picker](components-color-picker) — `ColorPicker`
-- [combobox](components-combobox) — `ComboboxList`, `Combobox`
+- [combobox](components-combobox) — `ComboboxList`, `Combobox`, `TagInput`
 - [command](components-command) — `CommandList`, `Command`
+- [compare-table](components-compare-table) — `CompareTable`
 - [consent](components-consent) — `ConsentBanner`
 - [context-menu](components-context-menu) — `ContextMenu`
 - [data-table](components-data-table) — `RowActions`, `DataTable`
-- [datepicker](components-datepicker) — `formatDate`, `DatePickerPanel`, `DatePicker`
+- [datepicker](components-datepicker) — `formatDate`, `isoWeek`, `weekDates`, `formatWeek`, `DatePickerPanel`, `DatePicker`
 - [datetimepicker](components-datetimepicker) — `toUtcIso`, `utcParts`, `dateTimePresets`, `DateTimePicker`
 - [description-list](components-description-list) — `DescriptionList`
 - [diff](components-diff) — `diffLines`, `DiffView`
@@ -37,31 +40,42 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [fab](components-fab) — `Fab`
 - [feature-grid](components-feature-grid) — `FeatureGrid`
 - [figure](components-figure) — `Figure`
+- [file-input](components-file-input) — `FileInput`
 - [form](components-form) — `CsrfField`, `Form`
 - [form-field](components-form-field) — `FormField`, `FormGrid`, `FormActions`
 - [grid](components-grid) — `Grid`, `gridColClasses`, `GridCol`
 - [hero](components-hero) — `Hero`
+- [inline-edit](components-inline-edit) — `InlineEdit`
 - [input](components-input) — `attr`, `messageAttrs`, `Counter`, `Input`, `FloatingInput`, `InputIcon`, `InputGroup`
 - [kbd](components-kbd) — `Kbd`
 - [lightbox](components-lightbox) — `Lightbox`, `LightboxLink`
 - [list-group](components-list-group) — `ListGroup`
+- [live-feed](components-live-feed) — `LiveFeedItem`, `LiveFeed`
+- [live-status](components-live-status) — `LiveStatus`
+- [load-more](components-load-more) — `LoadMore`
+- [loading-bar](components-loading-bar) — `LoadingBar`
+- [logo-cloud](components-logo-cloud) — `LogoCloud`
 - [menu](components-menu) — `Menu`
 - [menubar](components-menubar) — `Menubar`
 - [modal](components-modal) — `Modal`, `ConfirmModal`
+- [monthpicker](components-monthpicker) — `formatMonth`, `MonthPicker`, `YearPicker`
 - [navbar](components-navbar) — `Navbar`
 - [number-input](components-number-input) — `NumberInput`
 - [otp](components-otp) — `Otp`
 - [page-header](components-page-header) — `PageHeader`
 - [pagination](components-pagination) — `Pagination`
 - [popover](components-popover) — `Popover`, `PopoverTrigger`
+- [presence](components-presence) — `Presence`
 - [pricing](components-pricing) — `PricingTable`
-- [progress](components-progress) — `Progress`, `Spinner`
+- [progress](components-progress) — `Progress`, `ProgressRing`, `Meter`, `Spinner`
 - [prose](components-prose) — `Prose`, `proseHtml`
 - [rating](components-rating) — `Rating`
 - [ratio](components-ratio) — `Ratio`
+- [repeater](components-repeater) — `RepeaterNumber`, `Repeater`
 - [reveal](components-reveal) — `Reveal`, `RevealGroup`, `Parallax`, `LazySection`, `ScrollProgress`, `CountUp`, `ScrollSteps`
 - [scroll-area](components-scroll-area) — `ScrollArea`
 - [scrollspy](components-scrollspy) — `ScrollSpy`
+- [section](components-section) — `Section`
 - [segmented](components-segmented) — `Segmented`
 - [select](components-select) — `Select`
 - [separator](components-separator) — `Separator`
@@ -70,6 +84,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [site-footer](components-site-footer) — `SiteFooter`
 - [skeleton](components-skeleton) — `Skeleton`, `SkeletonTable`, `SkeletonCard`
 - [slider](components-slider) — `Slider`
+- [sortable](components-sortable) — `sortableAttrs`, `sortableItemAttrs`, `SortableHandle`, `SortableList`, `sortableOrder`
 - [split-pane](components-split-pane) — `SplitPane`
 - [stat](components-stat) — `Stat`
 - [switch](components-switch) — `Switch`
@@ -101,7 +116,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 ## templates
 
 - [core](templates-core) — `createCoreTemplate`
-- [errors](templates-errors)
+- [errors](templates-errors) — `createErrorTemplate`, `createErrorTemplates`
 - [layout](templates-layout) — `asRapidLayout`, `PageCrumbs`, `createLayoutTemplate`
 
 ## package
@@ -109,6 +124,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [assets](package-assets) — `uiAssetUrl`, `uiAssetsDir`, `copyUiAssets`
 - [shared-attrs](package-shared-attrs) — `mergeAttrs`, `renderAttrs`, `classAttrs`
 - [shared-classnames](package-shared-classnames) — `cx`
-- [shared-compose](package-shared-compose) — `emailFrom`, `telFrom`, `urlFrom`, `dateTimeFrom`
+- [shared-compose](package-shared-compose) — `emailFrom`, `telFrom`, `urlFrom`, `dateTimeFrom`, `rowsFrom`, `rowOpFrom`, `applyRowOp`, `tagsFrom`, `picksFrom`
 - [shared-icons](package-shared-icons) — `IconSprite`, `spriteSvg`, `Icon`
+- [shared-labels](package-shared-labels) — `resolveLabels`, `labelAttrs`, `withLabels`
 - [version](package-version)

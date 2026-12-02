@@ -68,6 +68,14 @@ What a frame receives: the page's markup, its title, and the route's `layoutData
 | `title` | `string` |  |  |
 | `page` | `P` |  |  |
 
+### `LayoutLabels`
+
+The text the frame of `createLayoutTemplate` prints of its own: its
+`Sidebar`'s (`nav`, `close`, `collapse`, `collapseText`) and its
+`SidebarLayout`'s (`drawerToggle`).
+
+Extends `SidebarLabels`, `SidebarLayoutLabels`.
+
 ### `LayoutConfig`
 
 | Prop | Type | Required | Description |
@@ -76,3 +84,4 @@ What a frame receives: the page's markup, its title, and the route's `layoutData
 | `navLinks` | `NavbarLink[]` |  |  |
 | `navActions` | `Html` |  |  |
 | `sidebarItems` | `MenuItem[]` |  |  |
+| `labels` | `Partial` |  | Built-in text of the frame; see `LayoutLabels`. |
