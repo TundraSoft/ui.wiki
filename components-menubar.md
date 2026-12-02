@@ -78,7 +78,7 @@ Menubar({
 <div class="menubar" id="editor-menu" aria-label="Editor" role="menubar" data-menubar="">
   <div class="menubar__item">
     <button type="button" class="menubar__button" role="menuitem" aria-haspopup="menu" aria-expanded="false" aria-controls="editor-menu-menu-0" tabindex="0" data-menubar-button="">File</button>
-    <div class="menubar__panel" id="editor-menu-menu-0" role="menu" data-menubar-panel hidden>
+    <div class="menubar__panel" id="editor-menu-menu-0" role="menu" data-menubar-panel data-noscript-open hidden>
       <ul class="menu__list">
         <li>
           <a class="menu__link" href="/docs/new">
@@ -113,7 +113,7 @@ Menubar({
   </div>
   <div class="menubar__item">
     <button type="button" class="menubar__button" role="menuitem" aria-haspopup="menu" aria-expanded="false" aria-controls="editor-menu-menu-1" tabindex="-1" data-menubar-button="">Edit</button>
-    <div class="menubar__panel" id="editor-menu-menu-1" role="menu" data-menubar-panel hidden>
+    <div class="menubar__panel" id="editor-menu-menu-1" role="menu" data-menubar-panel data-noscript-open hidden>
       <ul class="menu__list">
         <li>
           <a class="menu__link" href="#">
@@ -130,7 +130,7 @@ Menubar({
   </div>
   <div class="menubar__item">
     <button type="button" class="menubar__button" role="menuitem" aria-haspopup="menu" aria-expanded="false" aria-controls="editor-menu-menu-2" tabindex="-1" data-menubar-button="">Help</button>
-    <div class="menubar__panel" id="editor-menu-menu-2" role="menu" data-menubar-panel hidden>
+    <div class="menubar__panel" id="editor-menu-menu-2" role="menu" data-menubar-panel data-noscript-open hidden>
       <ul class="menu__list">
         <li>
           <a class="menu__link" href="/help">
@@ -147,7 +147,7 @@ Menubar({
 
 Classes defined by `components/menubar/menubar.css` — structural, token-driven; override from an unlayered stylesheet (see [Theming](UI-Theming)):
 
-`.js`, `.menu__link`, `.menubar`, `.menubar__button`, `.menubar__button--disabled`, `.menubar__item`, `.menubar__panel`
+`.menu__link`, `.menubar`, `.menubar__button`, `.menubar__button--disabled`, `.menubar__item`, `.menubar__panel`
 
 ## Behaviour
 
