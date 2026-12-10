@@ -50,6 +50,7 @@ Every export, generated from the sources — see [Reference](Reference).
 - [dropzone](components-dropzone)
 - [editor](components-editor)
 - [empty](components-empty)
+- [explorer](components-explorer)
 - [fab](components-fab)
 - [feature-grid](components-feature-grid)
 - [figure](components-figure)
