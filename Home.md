@@ -29,6 +29,7 @@ Every export, generated from the sources — see [Reference](Reference).
 - [calendar](components-calendar)
 - [card](components-card)
 - [card-fields](components-card-fields)
+- [card-grid](components-card-grid)
 - [carousel](components-carousel)
 - [chart](components-chart)
 - [chat](components-chat)

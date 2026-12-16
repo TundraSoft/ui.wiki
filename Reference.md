@@ -14,8 +14,9 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [breadcrumb](components-breadcrumb) — `Breadcrumb`
 - [button](components-button) — `Button`, `ButtonGroup`, `CopyButton`
 - [calendar](components-calendar) — `Calendar`
-- [card](components-card) — `CardMedia`, `CardHeader`, `CardBody`, `CardFooter`, `Card`
+- [card](components-card) — `CardMedia`, `CardHeader`, `CardBody`, `CardFooter`, `Card`, `CardEdit`
 - [card-fields](components-card-fields) — `CardFields`
+- [card-grid](components-card-grid) — `CardGrid`
 - [carousel](components-carousel) — `Carousel`
 - [chart](components-chart) — `ChartScript`, `chartOptions`, `Chart`
 - [chat](components-chat) — `ChatMessage`, `ChatDay`, `ChatNote`, `ChatList`, `ChatTyping`, `ChatComposer`, `Chat`
@@ -29,15 +30,15 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [compare-table](components-compare-table) — `CompareTable`
 - [consent](components-consent) — `ConsentBanner`
 - [context-menu](components-context-menu) — `ContextMenu`
-- [data-table](components-data-table) — `RowActions`, `DataTable`
+- [data-table](components-data-table) — `RowActions`, `DataTableCellEditor`, `DataTable`, `DataTableRows`
 - [datepicker](components-datepicker) — `formatDate`, `isoWeek`, `weekDates`, `formatWeek`, `DatePickerPanel`, `DatePicker`
 - [datetimepicker](components-datetimepicker) — `toUtcIso`, `utcParts`, `dateTimePresets`, `DateTimePicker`
 - [description-list](components-description-list) — `DescriptionList`
-- [diff](components-diff) — `diffLines`, `DiffView`
+- [diff](components-diff) — `diffLines`, `diffWords`, `DiffView`
 - [dropdown](components-dropdown) — `Dropdown`
 - [dropzone](components-dropzone) — `Dropzone`
-- [editor](components-editor) — `Editor`
-- [effects](components-effects) — `effectAttrs`
+- [editor](components-editor) — `EditorMentionList`, `Editor`
+- [effects](components-effects) — `effectAttrs`, `SwipeRow`
 - [empty](components-empty) — `Empty`
 - [explorer](components-explorer) — `ExplorerIcon`, `Explorer`
 - [fab](components-fab) — `Fab`
@@ -102,7 +103,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [textarea](components-textarea) — `Textarea`
 - [timeline](components-timeline) — `Timeline`
 - [timepicker](components-timepicker) — `timeToMinutes`, `minutesToTime`, `timeSlots`, `TimePicker`
-- [toast](components-toast) — `Toast`, `ToastRegion`
+- [toast](components-toast) — `Toast`, `UndoToast`, `undoAttrs`, `ToastRegion`
 - [toggle](components-toggle) — `Toggle`, `ToggleGroup`
 - [toolbar](components-toolbar) — `Toolbar`
 - [tooltip](components-tooltip) — `Tooltip`, `InfoTip`, `tipAttrs`
