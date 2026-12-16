@@ -18,6 +18,7 @@ Every export, generated from the sources — see [Reference](Reference).
 
 ### components
 
+- [action-strip](components-action-strip)
 - [alert](components-alert)
 - [avatar](components-avatar)
 - [back-to-top](components-back-to-top)
