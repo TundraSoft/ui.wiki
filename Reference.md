@@ -36,6 +36,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [dropdown](components-dropdown) — `Dropdown`
 - [dropzone](components-dropzone) — `Dropzone`
 - [editor](components-editor) — `Editor`
+- [effects](components-effects) — `effectAttrs`
 - [empty](components-empty) — `Empty`
 - [explorer](components-explorer) — `ExplorerIcon`, `Explorer`
 - [fab](components-fab) — `Fab`
@@ -50,6 +51,8 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [input](components-input) — `attr`, `messageAttrs`, `Counter`, `Input`, `FloatingInput`, `InputIcon`, `InputGroup`
 - [kbd](components-kbd) — `Kbd`
 - [lightbox](components-lightbox) — `Lightbox`, `LightboxLink`
+- [like-button](components-like-button) — `LikeButton`
+- [liquid-gauge](components-liquid-gauge) — `LiquidGauge`
 - [list-group](components-list-group) — `ListGroup`
 - [live-feed](components-live-feed) — `LiveFeedItem`, `LiveFeed`
 - [live-status](components-live-status) — `LiveStatus`
@@ -61,6 +64,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [modal](components-modal) — `Modal`, `ConfirmModal`
 - [monthpicker](components-monthpicker) — `formatMonth`, `MonthPicker`, `YearPicker`
 - [navbar](components-navbar) — `Navbar`
+- [notification-bell](components-notification-bell) — `NotificationBell`
 - [number-input](components-number-input) — `NumberInput`
 - [otp](components-otp) — `Otp`
 - [page-header](components-page-header) — `PageHeader`
@@ -74,6 +78,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [ratio](components-ratio) — `Ratio`
 - [repeater](components-repeater) — `RepeaterNumber`, `Repeater`
 - [reveal](components-reveal) — `Reveal`, `RevealGroup`, `Parallax`, `LazySection`, `ScrollProgress`, `CountUp`, `ScrollSteps`
+- [rolling-number](components-rolling-number) — `RollingNumber`
 - [scroll-area](components-scroll-area) — `ScrollArea`
 - [scrollspy](components-scrollspy) — `ScrollSpy`
 - [section](components-section) — `Section`
@@ -88,6 +93,8 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [sortable](components-sortable) — `sortableAttrs`, `sortableItemAttrs`, `SortableHandle`, `SortableList`, `sortableOrder`
 - [split-pane](components-split-pane) — `SplitPane`
 - [stat](components-stat) — `Stat`
+- [status-island](components-status-island) — `StatusIsland`
+- [streaming-text](components-streaming-text) — `StreamingText`
 - [switch](components-switch) — `Switch`
 - [tabs](components-tabs) — `Tabs`, `TabLinks`
 - [testimonial](components-testimonial) — `Testimonial`, `TestimonialGrid`
