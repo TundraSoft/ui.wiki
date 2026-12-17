@@ -79,6 +79,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [rating](components-rating) — `Rating`
 - [ratio](components-ratio) — `Ratio`
 - [repeater](components-repeater) — `RepeaterNumber`, `Repeater`
+- [resend](components-resend) — `Resend`
 - [reveal](components-reveal) — `Reveal`, `RevealGroup`, `Parallax`, `LazySection`, `ScrollProgress`, `CountUp`, `ScrollSteps`
 - [rolling-number](components-rolling-number) — `RollingNumber`
 - [scroll-area](components-scroll-area) — `ScrollArea`
@@ -103,13 +104,14 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [textarea](components-textarea) — `Textarea`
 - [timeline](components-timeline) — `Timeline`
 - [timepicker](components-timepicker) — `timeToMinutes`, `minutesToTime`, `timeSlots`, `TimePicker`
-- [toast](components-toast) — `Toast`, `UndoToast`, `undoAttrs`, `ToastRegion`
+- [toast](components-toast) — `Toast`, `UndoToast`, `undoAttrs`, `ToastTemplate`, `ToastRegion`
 - [toggle](components-toggle) — `Toggle`, `ToggleGroup`
 - [toolbar](components-toolbar) — `Toolbar`
 - [tooltip](components-tooltip) — `Tooltip`, `InfoTip`, `tipAttrs`
 - [tour](components-tour) — `Tour`
 - [transfer](components-transfer) — `Transfer`
 - [tree](components-tree) — `Tree`
+- [uptime-bar](components-uptime-bar) — `UptimeBar`
 - [wizard](components-wizard) — `Wizard`
 
 ## layouts

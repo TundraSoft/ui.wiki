@@ -92,6 +92,7 @@ Every export, generated from the sources — see [Reference](Reference).
 - [rating](components-rating)
 - [ratio](components-ratio)
 - [repeater](components-repeater)
+- [resend](components-resend)
 - [reveal](components-reveal)
 - [rolling-number](components-rolling-number)
 - [scroll-area](components-scroll-area)
@@ -123,6 +124,7 @@ Every export, generated from the sources — see [Reference](Reference).
 - [tour](components-tour)
 - [transfer](components-transfer)
 - [tree](components-tree)
+- [uptime-bar](components-uptime-bar)
 - [wizard](components-wizard)
 
 ### layouts
