@@ -97,6 +97,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [split-pane](components-split-pane) — `SplitPane`
 - [stat](components-stat) — `Stat`
 - [status-island](components-status-island) — `StatusIsland`
+- [status-mark](components-status-mark) — `StatusMark`
 - [streaming-text](components-streaming-text) — `StreamingText`
 - [switch](components-switch) — `Switch`
 - [tabs](components-tabs) — `Tabs`, `TabLinks`

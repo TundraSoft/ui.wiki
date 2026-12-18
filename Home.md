@@ -110,6 +110,7 @@ Every export, generated from the sources — see [Reference](Reference).
 - [split-pane](components-split-pane)
 - [stat](components-stat)
 - [status-island](components-status-island)
+- [status-mark](components-status-mark)
 - [streaming-text](components-streaming-text)
 - [switch](components-switch)
 - [tabs](components-tabs)
