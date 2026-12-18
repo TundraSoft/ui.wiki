@@ -7,11 +7,11 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 
 - [action-strip](components-action-strip) — `confirmAttrs`, `ActionStrip`, `ActionSheet`
 - [activity-heatmap](components-activity-heatmap) — `ActivityHeatmap`
-- [alert](components-alert) — `Alert`, `FormErrorAlert`
+- [alert](components-alert) — `alertDismissed`, `Alert`, `FormErrorAlert`
 - [avatar](components-avatar) — `Avatar`, `AvatarGroup`
 - [back-to-top](components-back-to-top) — `BackToTop`
-- [badge](components-badge) — `Badge`, `Chip`
-- [banner](components-banner) — `Banner`
+- [badge](components-badge) — `Badge`, `Count`, `Chip`
+- [banner](components-banner) — `bannerDismissed`, `Banner`
 - [before-after](components-before-after) — `BeforeAfter`
 - [breadcrumb](components-breadcrumb) — `Breadcrumb`
 - [button](components-button) — `Button`, `ButtonGroup`, `CopyButton`
@@ -28,7 +28,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [code](components-code) — `codeHtml`, `CodeBlock`
 - [collapsible](components-collapsible) — `Collapsible`, `Accordion`
 - [color-picker](components-color-picker) — `ColorPicker`
-- [combobox](components-combobox) — `ComboboxList`, `Combobox`, `ComboboxCreated`, `TagInput`
+- [combobox](components-combobox) — `toneDot`, `ComboboxList`, `Combobox`, `ComboboxCreated`
 - [command](components-command) — `CommandList`, `Command`
 - [compare-table](components-compare-table) — `CompareTable`
 - [consent](components-consent) — `ConsentBanner`
@@ -49,14 +49,13 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [figure](components-figure) — `Figure`
 - [file-input](components-file-input) — `FileInput`
 - [form](components-form) — `CsrfField`, `Form`
-- [form-field](components-form-field) — `FormField`, `FormGrid`, `FormActions`
+- [form-field](components-form-field) — `FormField`, `FormFieldset`, `FormGrid`, `FormActions`
 - [grid](components-grid) — `Grid`, `gridColClasses`, `GridCol`
 - [hero](components-hero) — `Hero`
 - [inbox](components-inbox) — `InboxItem`, `Inbox`
 - [inline-edit](components-inline-edit) — `InlineEdit`
-- [input](components-input) — `attr`, `messageAttrs`, `Counter`, `Input`, `FloatingInput`, `InputIcon`, `InputGroup`
+- [input](components-input) — `attr`, `messageAttrs`, `joinIds`, `Counter`, `Input`, `FloatingInput`, `InputIcon`, `InputGroup`
 - [kanban](components-kanban) — `KanbanCard`, `KanbanColumn`, `Kanban`, `kanbanMove`
-- [kbd](components-kbd) — `Kbd`
 - [lightbox](components-lightbox) — `Lightbox`, `LightboxLink`
 - [like-button](components-like-button) — `LikeButton`
 - [liquid-gauge](components-liquid-gauge) — `LiquidGauge`
@@ -68,7 +67,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [logo-cloud](components-logo-cloud) — `LogoCloud`
 - [menu](components-menu) — `Menu`
 - [menubar](components-menubar) — `Menubar`
-- [modal](components-modal) — `Modal`, `ConfirmModal`
+- [modal](components-modal) — `dialogHeading`, `Modal`, `ConfirmModal`
 - [monthpicker](components-monthpicker) — `formatMonth`, `MonthPicker`, `YearPicker`
 - [navbar](components-navbar) — `Navbar`
 - [notification-bell](components-notification-bell) — `NotificationBell`
@@ -111,14 +110,14 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [testimonial](components-testimonial) — `Testimonial`, `TestimonialGrid`
 - [textarea](components-textarea) — `Textarea`
 - [timeline](components-timeline) — `Timeline`
-- [timepicker](components-timepicker) — `timeToMinutes`, `minutesToTime`, `timeSlots`, `TimePicker`
+- [timepicker](components-timepicker) — `timeToMinutes`, `minutesToTime`, `timeSlots`, `formatTime12`, `TimePicker`
 - [toast](components-toast) — `Toast`, `UndoToast`, `undoAttrs`, `ToastTemplate`, `ToastRegion`
 - [toggle](components-toggle) — `Toggle`, `ToggleGroup`
 - [toolbar](components-toolbar) — `Toolbar`
-- [tooltip](components-tooltip) — `Tooltip`, `InfoTip`, `tipAttrs`
+- [tooltip](components-tooltip) — `InfoTip`, `tipAttrs`
 - [tour](components-tour) — `Tour`
 - [transfer](components-transfer) — `Transfer`
-- [tree](components-tree) — `Tree`
+- [tree](components-tree) — `Tree`, `TreeBranch`
 - [uptime-bar](components-uptime-bar) — `UptimeBar`
 - [wizard](components-wizard) — `Wizard`
 

@@ -34,6 +34,7 @@ billed-to block, a settings summary).
 
 - `"sm"`
 - `"md"`
+- `"lg"`
 
 ### `DescriptionItem`
 
@@ -66,7 +67,7 @@ DescriptionList({
   items: [
     { term: "Invoice", description: "INV-2048" },
     { term: "Client", description: "Northwind Traders" },
-    { term: "Status", description: Badge({ label: "Paid", variant: "success", dot: true }) },
+    { term: "Status", description: Badge({ label: "Paid", tone: "success", dot: true }) },
     { term: "Total", description: "$12,400.00" },
   ],
 })
@@ -127,4 +128,4 @@ DescriptionList({
 
 Classes defined by `components/description-list/description-list.css` — structural, token-driven; override from an unlayered stylesheet (see [Theming](UI-Theming)):
 
-`.description-list`, `.description-list--columns`, `.description-list--divided`, `.description-list--inline`, `.description-list--sm`, `.description-list__description`, `.description-list__item`, `.description-list__term`
+`.description-list`, `.description-list--columns`, `.description-list--divided`, `.description-list--inline`, `.description-list--lg`, `.description-list--sm`, `.description-list__description`, `.description-list__item`, `.description-list__term`
