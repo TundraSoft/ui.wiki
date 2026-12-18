@@ -358,6 +358,12 @@ Input({
           </div>
         </div>
       </div>
+      <template data-select-option>
+        <div class="combobox__option" role="option" aria-selected="false" data-value="">
+          <span class="combobox__option-label"></span>
+          <span class="combobox__check" aria-hidden="true"></span>
+        </div>
+      </template>
     </div>
   </span>
 </div>
@@ -418,6 +424,12 @@ Input({
           </div>
         </div>
       </div>
+      <template data-select-option>
+        <div class="combobox__option" role="option" aria-selected="false" data-value="">
+          <span class="combobox__option-label"></span>
+          <span class="combobox__check" aria-hidden="true"></span>
+        </div>
+      </template>
     </div>
   </span>
   <input type="tel" class="input input-group__control" inputmode="tel" id="phone" name="phone" pattern="[0-9 \(\)\-]{4,20}" autocomplete="tel-national">
@@ -507,6 +519,12 @@ Input({ id: "phone-flags", name: "phone", type: "tel", countries: sampleCountrie
           </div>
         </div>
       </div>
+      <template data-select-option>
+        <div class="combobox__option" role="option" aria-selected="false" data-value="">
+          <span class="combobox__option-label"></span>
+          <span class="combobox__check" aria-hidden="true"></span>
+        </div>
+      </template>
     </div>
   </span>
   <input type="tel" class="input input-group__control" inputmode="tel" id="phone-flags" name="phone" pattern="[0-9 \(\)\-]{4,20}" autocomplete="tel-national">

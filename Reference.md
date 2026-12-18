@@ -6,17 +6,20 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 ## components
 
 - [action-strip](components-action-strip) — `confirmAttrs`, `ActionStrip`, `ActionSheet`
+- [activity-heatmap](components-activity-heatmap) — `ActivityHeatmap`
 - [alert](components-alert) — `Alert`, `FormErrorAlert`
 - [avatar](components-avatar) — `Avatar`, `AvatarGroup`
 - [back-to-top](components-back-to-top) — `BackToTop`
 - [badge](components-badge) — `Badge`, `Chip`
 - [banner](components-banner) — `Banner`
+- [before-after](components-before-after) — `BeforeAfter`
 - [breadcrumb](components-breadcrumb) — `Breadcrumb`
 - [button](components-button) — `Button`, `ButtonGroup`, `CopyButton`
 - [calendar](components-calendar) — `Calendar`
 - [card](components-card) — `CardMedia`, `CardHeader`, `CardBody`, `CardFooter`, `Card`, `CardEdit`
 - [card-fields](components-card-fields) — `CardFields`
 - [card-grid](components-card-grid) — `CardGrid`
+- [card-stack](components-card-stack) — `CardStack`
 - [carousel](components-carousel) — `Carousel`
 - [chart](components-chart) — `ChartScript`, `chartOptions`, `Chart`
 - [chat](components-chat) — `ChatMessage`, `ChatDay`, `ChatNote`, `ChatList`, `ChatTyping`, `ChatComposer`, `Chat`
@@ -49,8 +52,10 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [form-field](components-form-field) — `FormField`, `FormGrid`, `FormActions`
 - [grid](components-grid) — `Grid`, `gridColClasses`, `GridCol`
 - [hero](components-hero) — `Hero`
+- [inbox](components-inbox) — `InboxItem`, `Inbox`
 - [inline-edit](components-inline-edit) — `InlineEdit`
 - [input](components-input) — `attr`, `messageAttrs`, `Counter`, `Input`, `FloatingInput`, `InputIcon`, `InputGroup`
+- [kanban](components-kanban) — `KanbanCard`, `KanbanColumn`, `Kanban`, `kanbanMove`
 - [kbd](components-kbd) — `Kbd`
 - [lightbox](components-lightbox) — `Lightbox`, `LightboxLink`
 - [like-button](components-like-button) — `LikeButton`
@@ -76,6 +81,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [pricing](components-pricing) — `PricingTable`
 - [progress](components-progress) — `Progress`, `ProgressRing`, `Meter`, `Spinner`
 - [prose](components-prose) — `Prose`, `proseHtml`
+- [pull-refresh](components-pull-refresh) — `PullRefresh`, `PullRefreshButton`
 - [rating](components-rating) — `Rating`
 - [ratio](components-ratio) — `Ratio`
 - [repeater](components-repeater) — `RepeaterNumber`, `Repeater`
@@ -89,6 +95,7 @@ Every exported function, type and constant, one page per module. Guides: [Gettin
 - [select](components-select) — `Select`
 - [separator](components-separator) — `Separator`
 - [sheet](components-sheet) — `Sheet`
+- [shortcuts](components-shortcuts) — `parseShortcut`, `ShortcutKeys`, `shortcutAttrs`, `ShortcutsDialog`
 - [sidebar](components-sidebar) — `Sidebar`, `SidebarToggle`
 - [site-footer](components-site-footer) — `SiteFooter`
 - [skeleton](components-skeleton) — `Skeleton`, `SkeletonTable`, `SkeletonCard`

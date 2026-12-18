@@ -333,6 +333,12 @@ Editor({
           </div>
         </div>
       </div>
+      <template data-select-option>
+        <div class="combobox__option" role="option" aria-selected="false" data-value="">
+          <span class="combobox__option-label"></span>
+          <span class="combobox__check" aria-hidden="true"></span>
+        </div>
+      </template>
     </div>
     <button type="button" class="editor__tool" data-editor-cmd="heading" aria-label="Heading" title="Heading">
       <svg width="15" height="15" width="2" …>…</svg>
@@ -479,6 +485,12 @@ Editor({
               </div>
             </div>
           </div>
+          <template data-select-option>
+            <div class="combobox__option" role="option" aria-selected="false" data-value="">
+              <span class="combobox__option-label"></span>
+              <span class="combobox__check" aria-hidden="true"></span>
+            </div>
+          </template>
         </div>
       </div>
       <div class="editor__dialog-actions">
@@ -567,6 +579,12 @@ Editor({
           </div>
         </div>
       </div>
+      <template data-select-option>
+        <div class="combobox__option" role="option" aria-selected="false" data-value="">
+          <span class="combobox__option-label"></span>
+          <span class="combobox__check" aria-hidden="true"></span>
+        </div>
+      </template>
     </div>
     <button type="button" class="editor__tool" data-editor-cmd="heading" aria-label="Heading" title="Heading">
       <svg width="15" height="15" width="2" …>…</svg>
@@ -713,6 +731,12 @@ Editor({
               </div>
             </div>
           </div>
+          <template data-select-option>
+            <div class="combobox__option" role="option" aria-selected="false" data-value="">
+              <span class="combobox__option-label"></span>
+              <span class="combobox__check" aria-hidden="true"></span>
+            </div>
+          </template>
         </div>
       </div>
       <div class="editor__dialog-actions">
@@ -1170,6 +1194,12 @@ Editor({
               </div>
             </div>
           </div>
+          <template data-select-option>
+            <div class="combobox__option" role="option" aria-selected="false" data-value="">
+              <span class="combobox__option-label"></span>
+              <span class="combobox__check" aria-hidden="true"></span>
+            </div>
+          </template>
         </div>
       </div>
       <div class="editor__dialog-actions">
@@ -1319,6 +1349,12 @@ Editor({
               </div>
             </div>
           </div>
+          <template data-select-option>
+            <div class="combobox__option" role="option" aria-selected="false" data-value="">
+              <span class="combobox__option-label"></span>
+              <span class="combobox__check" aria-hidden="true"></span>
+            </div>
+          </template>
         </div>
       </div>
       <div class="editor__dialog-actions">
@@ -1402,6 +1438,12 @@ Editor({
           </div>
         </div>
       </div>
+      <template data-select-option>
+        <div class="combobox__option" role="option" aria-selected="false" data-value="">
+          <span class="combobox__option-label"></span>
+          <span class="combobox__check" aria-hidden="true"></span>
+        </div>
+      </template>
     </div>
     <button type="button" class="editor__tool" data-editor-cmd="heading" aria-label="Heading" title="Heading">
       <svg width="15" height="15" width="2" …>…</svg>
@@ -1549,6 +1591,12 @@ Editor({
               </div>
             </div>
           </div>
+          <template data-select-option>
+            <div class="combobox__option" role="option" aria-selected="false" data-value="">
+              <span class="combobox__option-label"></span>
+              <span class="combobox__check" aria-hidden="true"></span>
+            </div>
+          </template>
         </div>
       </div>
       <div class="editor__dialog-actions">
@@ -1658,6 +1706,12 @@ Editor({
           </div>
         </div>
       </div>
+      <template data-select-option>
+        <div class="combobox__option" role="option" aria-selected="false" data-value="">
+          <span class="combobox__option-label"></span>
+          <span class="combobox__check" aria-hidden="true"></span>
+        </div>
+      </template>
     </div>
     <button type="button" class="editor__tool" data-editor-cmd="heading" aria-label="Heading" title="Heading">
       <svg width="15" height="15" width="2" …>…</svg>
@@ -1825,6 +1879,12 @@ Editor({
               </div>
             </div>
           </div>
+          <template data-select-option>
+            <div class="combobox__option" role="option" aria-selected="false" data-value="">
+              <span class="combobox__option-label"></span>
+              <span class="combobox__check" aria-hidden="true"></span>
+            </div>
+          </template>
         </div>
       </div>
       <div class="editor__dialog-actions">
